@@ -29,12 +29,12 @@ public class ControllerTodo {
         services.createTask(title);
         return "redirect:/";
     }
-    @GetMapping("{id}/delete")
+    @GetMapping("/{id}/delete")
     public String getTask(@PathVariable Long id){
        services.deleteTask(id);
         return "redirect:/";
     }
-    @GetMapping("{id}/toggle")
+    @GetMapping("/{id}/toggle")
     public String toggleTask(@PathVariable Long id){
         services.toggleTask(id);
         return "redirect:/";
